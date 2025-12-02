@@ -1,0 +1,98 @@
+[
+  {
+    "serviceId": 1,
+    "serviceName": "Winter Clothes For Pets",
+    "providerName": "PawCare Studio",
+    "providerEmail": "info@pawcare.com",
+    "price": 25,
+    "rating": 4.9,
+    "slotsAvailable": 4,
+    "description": "Custom coat fitting and warm outfit options to keep your dog comfortable in the cold.",
+    "image": "https://i.ibb.co/60Qj1nK9/image.png",
+    "category": "Clothing"
+  },
+  {
+    "serviceId": 2,
+    "serviceName": "Winter Grooming & Paw Treatment",
+    "providerName": "CozyPets Grooming",
+    "providerEmail": "hello@cozypets.com",
+    "price": 30,
+    "rating": 4.8,
+    "slotsAvailable": 3,
+    "description": "Professional grooming with moisturizing paw balm and winter-safe shampoo.",
+    "image": "https://i.ibb.co/C3R7dnTG/image.png",
+    "category": "Grooming"
+  },
+  {
+    "serviceId": 3,
+    "serviceName": "Heated Pet Bedding Setup",
+    "providerName": "WarmNest Pet Supplies",
+    "providerEmail": "support@warmnest.com",
+    "price": 40,
+    "rating": 4.7,
+    "slotsAvailable": 5,
+    "description": "Installation and setup of heated pet beds designed for safe and cozy winter sleep.",
+    "image": "https://i.ibb.co/B5fsX0mQ/image.png",
+    "category": "Comfort"
+  },
+  {
+    "serviceId": 4,
+    "serviceName": "Winter Nutrition Consultation",
+    "providerName": "HealthyPaws Nutritionists",
+    "providerEmail": "contact@healthypaws.com",
+    "price": 35,
+    "rating": 4.9,
+    "slotsAvailable": 6,
+    "description": "Personalized winter diet plan to boost immunity and maintain your pet’s energy levels.",
+    "image": "https://i.ibb.co/d4R1GR5L/image.png",
+    "category": "Health"
+  },
+  {
+    "serviceId": 5,
+    "serviceName": "Cold Weather Exercise Sessions",
+    "providerName": "SnowPaw Fitness",
+    "providerEmail": "trainer@snowpaw.com",
+    "price": 28,
+    "rating": 4.6,
+    "slotsAvailable": 4,
+    "description": "Guided outdoor or indoor winter exercise sessions to keep your pet active safely.",
+    "image": "https://i.ibb.co/ccLGXvHp/image.png",
+    "category": "Fitness"
+  },
+  {
+    "serviceId": 6,
+    "serviceName": "Frostbite Protection & Checkup",
+    "providerName": "VetCare Plus",
+    "providerEmail": "care@vetcareplus.com",
+    "price": 50,
+    "rating": 5.0,
+    "slotsAvailable": 2,
+    "description": "Comprehensive frostbite screening and winter health checkup for pets.",
+    "image": "https://i.ibb.co/bgykxzHG/image.png",
+    "category": "Medical"
+  },
+  {
+    "serviceId": 5,
+    "serviceName": "Cold Weather Exercise Sessions",
+    "providerName": "SnowPaw Fitness",
+    "providerEmail": "trainer@snowpaw.com",
+    "price": 28,
+    "rating": 4.6,
+    "slotsAvailable": 4,
+    "description": "Guided outdoor or indoor winter exercise sessions to keep your pet active safely.",
+    "image": "https://i.ibb.co/ccLGXvHp/image.png",
+    "category": "Fitness"
+  },
+  {
+    "serviceId": 6,
+    "serviceName": "Frostbite Protection & Checkup",
+    "providerName": "VetCare Plus",
+    "providerEmail": "care@vetcareplus.com",
+    "price": 50,
+    "rating": 5.0,
+    "slotsAvailable": 2,
+    "description": "Comprehensive frostbite screening and winter health checkup for pets.",
+    "image": "https://i.ibb.co/bgykxzHG/image.png",
+    "category": "Medical"
+  }
+]

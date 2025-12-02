@@ -1,0 +1,16 @@
+@import "tailwindcss";
+@plugin "daisyui";
+@import 'swiper/css';
+@import 'swiper/css/navigation';
+@import 'swiper/css/pagination';
+
+
+:root{
+  @apply  bg-[#F9F5F0]
+}
+.active{
+  @apply text-pink-500 bg-pink-100
+}
+
+
+
